@@ -1,0 +1,4 @@
+﻿ID_Ensayo,Timestamp,GeometriaCortada,Material,Espesor_mm,Potencia_W,Velocidad_mms,GasAsistencia,PresionGas_Bar,EnergiaEfectiva_Jmm2,AnchoSangria_Kerf_mm,EstadoResultado,TiempoTotal_seg,Empresa
+3,"2026-11-19 12:12:20","Brida Perforación Central (260x180 mm / Ø76 mm)","Acero al Carbono SAE 1010",3.20,3850,22.0,O2,2.4,28.910,0.540,SOBREQUEMADO_ESCORIA,15.60,"Diseños Vidoret"
+2,"2026-11-19 12:08:20","Pieza Corporativa DV Diseños Vidoret (260x180 mm)","Acero Inoxidable AISI 304",2.00,1150,78.0,N2,13.0,2.771,0.089,SIN_PERFORACION,11.20,"Diseños Vidoret"
+1,"2026-11-19 12:03:20","Chapa Perforada Multipunto (260x180 mm / 4 Agujeros)","Acero al Carbono SAE 1010",3.20,2200,42.0,O2,1.8,8.105,0.198,CORTE_OPTIMO,18.40,"Diseños Vidoret"
